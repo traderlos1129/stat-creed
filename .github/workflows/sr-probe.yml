@@ -1,6 +1,6 @@
 name: Sports Reference access test
-# One-time check: can GitHub's servers read the Sports Reference team stats page?
-# Makes a single polite request (well inside SR's bot policy) and reports the result.
+# Development helper: downloads the four Sports Reference team tables (4 polite requests, 5 s apart)
+# and keeps the raw pages as a short-lived build artifact so the parser can be tested.
 on:
   push:
     paths: ['.github/workflows/sr-probe.yml']
@@ -11,19 +11,18 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Request the school stats page once
+      - name: Download the four tables
         run: |
-          URL="https://www.sports-reference.com/cbb/seasons/men/2027-school-stats.html"
-          code=$(curl -sS -L -o page.html -w "%{http_code}" \
-            -A "StatCreed/1.0 (personal stats site; github.com/traderlos1129/stat-creed)" "$URL" || echo "curl_failed")
-          rows=$(grep -c '<tr ><th scope="row" class="right "' page.html || true)
-          bytes=$(wc -c < page.html || echo 0)
-          echo "HTTP status: $code"
-          echo "Page size: $bytes bytes"
-          echo "Team rows found: $rows"
-          {
-            echo "### Sports Reference access test"
-            echo "- HTTP status: **$code**"
-            echo "- Page size: $bytes bytes"
-            echo "- Team rows found: **$rows**"
-          } >> "$GITHUB_STEP_SUMMARY"
+          mkdir raw
+          for p in school-stats opponent-stats advanced-school-stats advanced-opponent-stats; do
+            code=$(curl -sS -L --retry 3 --retry-delay 10 -o raw/$p.html -w "%{http_code}" \
+              -A "StatCreed/1.0 (personal stats site; github.com/traderlos1129/stat-creed)" \
+              "https://www.sports-reference.com/cbb/seasons/men/2027-$p.html")
+            echo "$p: HTTP $code, $(wc -c < raw/$p.html) bytes"
+            sleep 5
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sr-raw
+          path: raw/
+          retention-days: 3
