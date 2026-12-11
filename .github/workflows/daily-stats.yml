@@ -1,0 +1,56 @@
+name: Daily Sports Reference stats
+# Pulls the four Sports Reference team tables each morning (about 2:15 AM Alaska time,
+# with a backup run at about 3:45 AM) and saves them in data/sr/. The StatCreed site's
+# morning update reads them from here. A failed run opens a GitHub issue (emailed to the owner).
+on:
+  schedule:
+    - cron: '17 11 * * *'   # 2:17 AM Alaska (AKST)
+    - cron: '47 12 * * *'   # 3:47 AM Alaska: backup run, only works if the first one did not succeed today
+  workflow_dispatch:
+  push:
+    paths: ['scripts/fetch_sr.py', '.github/workflows/daily-stats.yml']
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: daily-stats
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skip if today's stats are already in
+        id: check
+        run: |
+          today=$(TZ=America/Anchorage date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f data/sr/meta.json ] && \
+             python3 -c "import json,sys;m=json.load(open('data/sr/meta.json'));sys.exit(0 if m.get('status')=='ok' and m.get('stats_date_alaska')=='$today' else 1)"; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Already updated today."
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
+        with: { python-version: '3.12' }
+      - name: Download and validate
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          pip install -q lxml
+          python3 scripts/fetch_sr.py data/sr
+      - name: Save to the repo
+        if: always() && steps.check.outputs.skip != 'true'
+        run: |
+          git config user.name "statcreed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sr
+          git diff --cached --quiet || git commit -m "Stats update $(TZ=America/Anchorage date +'%b %-d, %Y %H:%M') AKST"
+          git push
+      - name: Alert on failure
+        if: failure()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          body="The daily stats download failed on $(TZ=America/Anchorage date +'%b %-d %H:%M') Alaska time. Run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          n=$(gh issue list --label stats-failure --state open --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body "$body"; else
+            gh label create stats-failure --color B60205 2>/dev/null || true
+            gh issue create --title "StatCreed: daily stats update failed" --label stats-failure --body "$body"; fi
