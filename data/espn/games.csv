@@ -2141,3 +2141,20 @@ event_id,date,home_id,home,home_conf_id,home_score,away_id,away,away_conf_id,awa
 401926205,2026-12-10,2678,VMI,24,89,495,Bluefield,,46,0,0
 401927394,2026-12-10,47,Howard,16,61,2350,Loyola Chicago,3,71,0,0
 401927868,2026-12-10,2464,Northern Arizona,5,82,131646,Nelson American Indian,,68,0,0
+401906856,2026-12-11,2509,Purdue,7,90,2633,Tennessee,23,63,0,0
+401909803,2026-12-11,2306,Kansas State,8,75,2724,Wichita State,62,69,1,0
+401911402,2026-12-11,235,Memphis,62,78,2253,Grand Canyon,44,84,0,0
+401911710,2026-12-11,2710,Western Illinois,20,56,2634,Tennessee State,20,70,0,1
+401912236,2026-12-11,171,Columbia,12,88,349,Army,22,82,0,0
+401917566,2026-12-11,301,San Diego,29,87,2504,Prairie View A&M,26,66,0,0
+401918963,2026-12-11,152,NC State,2,80,2430,UNC Greensboro,24,49,0,0
+401924923,2026-12-11,36,Colorado State,21,88,2751,Wyoming,44,84,0,0
+401925016,2026-12-11,204,Oregon State,21,117,2320,Lamar,25,90,0,0
+401925883,2026-12-11,21,San Diego State,21,81,147,Montana State,5,60,0,0
+401925928,2026-12-11,94,Northern Kentucky,45,82,2569,South Carolina State,16,76,0,0
+401926231,2026-12-11,2636,UTSA,62,73,2172,Denver,29,81,0,0
+401926798,2026-12-11,2335,Liberty,11,118,3077,Kentucky Christian,,47,0,0
+401927355,2026-12-11,2181,Drake,18,85,2428,North Carolina Central,16,67,0,0
+401927372,2026-12-11,339,Evansville,18,105,2855,Brescia,,62,0,0
+401927391,2026-12-11,300,UC Irvine,9,89,2460,Northern Iowa,18,79,0,0
+401929375,2026-12-11,2453,North Alabama,30,118,2161,Cumberland,,71,0,0
