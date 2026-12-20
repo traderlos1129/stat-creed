@@ -1,8 +1,8 @@
 {
  "source": "sports-reference.com",
  "season": 2027,
- "fetched_at_utc": "2026-12-19T11:43:52Z",
- "stats_date_alaska": "2026-12-19",
+ "fetched_at_utc": "2026-12-20T11:43:59Z",
+ "stats_date_alaska": "2026-12-20",
  "tables": {
   "school": "ok (365 rows)",
   "opp": "ok (365 rows)",
