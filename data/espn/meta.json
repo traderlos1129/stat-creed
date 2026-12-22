@@ -2,13 +2,13 @@
  "source": "ESPN public scoreboard feed (unofficial)",
  "use": "private test only",
  "season": 2027,
- "fetched_at_utc": "2026-12-21T12:16:21Z",
- "stats_date_alaska": "2026-12-21",
+ "fetched_at_utc": "2026-12-22T12:12:57Z",
+ "stats_date_alaska": "2026-12-22",
  "days_read": 5,
- "days_range": "2026-12-16 to 2026-12-20",
- "finished_games": 2596,
+ "days_range": "2026-12-17 to 2026-12-21",
+ "finished_games": 2660,
  "status": "ok",
  "errors": [],
  "skipped_games": [],
- "teams": 701
+ "teams": 705
 }
