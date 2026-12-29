@@ -1,7 +1,7 @@
 {
  "source": "sports-reference.com",
  "season": 2027,
- "fetched_at_utc": "2026-12-29T11:18:46Z",
+ "fetched_at_utc": "2026-12-29T18:51:17Z",
  "stats_date_alaska": "2026-12-29",
  "tables": {
   "school": "ok (365 rows)",
@@ -9,8 +9,6 @@
   "adv": "ok (365 rows)",
   "advopp": "ok (365 rows)"
  },
- "status": "failed",
- "errors": [
-  "opponent points check failed: 317/365"
- ]
+ "status": "ok",
+ "errors": []
 }
