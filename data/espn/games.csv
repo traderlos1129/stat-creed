@@ -2923,3 +2923,50 @@ event_id,date,home_id,home,home_conf_id,home_score,away_id,away,away_conf_id,awa
 401929195,2026-12-30,204,Oregon State,21,109,2848,Western Oregon,,50,0,0
 401929414,2026-12-30,155,North Dakota,49,129,2399,Minnesota Morris,,68,0,0
 401929422,2026-12-30,50,Florida A&M,26,74,7639,Thomas,,84,0,0
+401905211,2026-12-31,232,Charleston,10,102,111,Northeastern,10,79,0,1
+401905212,2026-12-31,2619,Stony Brook,10,56,2405,Monmouth,10,54,0,1
+401905213,2026-12-31,2729,William & Mary,10,90,2182,Drexel,10,76,0,1
+401905214,2026-12-31,2210,Elon,10,65,2448,North Carolina A&T,10,74,0,1
+401905215,2026-12-31,350,UNC Wilmington,10,85,2097,Campbell,10,78,0,1
+401905603,2026-12-31,166,New Mexico State,11,71,2229,Florida International,11,82,0,1
+401905604,2026-12-31,55,Jacksonville State,11,62,2393,Middle Tennessee,11,61,0,1
+401905605,2026-12-31,338,Kennesaw State,11,61,98,Western Kentucky,11,65,0,1
+401905606,2026-12-31,2534,Sam Houston,11,70,2623,Missouri State,11,76,0,1
+401911547,2026-12-31,2197,Eastern Illinois,20,64,2546,Southeast Missouri State,20,88,0,1
+401911711,2026-12-31,88,Southern Indiana,20,67,2634,Tennessee State,20,80,0,1
+401911957,2026-12-31,2026,App State,27,75,2653,Troy,27,85,0,1
+401911958,2026-12-31,324,Coastal Carolina,27,68,2348,Louisiana Tech,27,86,0,1
+401911959,2026-12-31,290,Georgia Southern,27,77,309,Louisiana,27,74,0,1
+401911960,2026-12-31,2247,Georgia State,27,82,2572,Southern Miss,27,64,0,1
+401911961,2026-12-31,256,James Madison,27,96,2032,Arkansas State,27,93,0,1
+401911962,2026-12-31,276,Marshall,27,70,6,South Alabama,27,73,0,1
+401911963,2026-12-31,295,Old Dominion,27,68,2433,UL Monroe,27,61,0,1
+401913426,2026-12-31,331,Eastern Washington,5,93,253,Southern Utah,5,84,0,1
+401913427,2026-12-31,70,Idaho,5,94,3101,Utah Tech,5,76,0,1
+401913428,2026-12-31,149,Montana,5,80,2458,Northern Colorado,5,71,0,1
+401913429,2026-12-31,147,Montana State,5,79,2502,Portland State,5,74,0,1
+401913430,2026-12-31,2692,Weber State,5,67,2464,Northern Arizona,5,81,0,1
+401917386,2026-12-31,27,UC Riverside,9,70,13,Cal Poly,9,73,0,1
+401917387,2026-12-31,2239,Cal State Fullerton,9,92,28,UC San Diego,9,101,0,1
+401917388,2026-12-31,299,Long Beach State,9,51,300,UC Irvine,9,59,0,1
+401917389,2026-12-31,2856,California Baptist,9,57,2540,UC Santa Barbara,9,64,0,1
+401917390,2026-12-31,3084,Utah Valley,9,77,2934,Cal State Bakersfield,9,64,0,1
+401917391,2026-12-31,16,Sacramento State,9,66,2463,Cal State Northridge,9,81,0,1
+401917911,2026-12-31,288,Lipscomb,46,83,2698,West Georgia,30,74,0,0
+401917947,2026-12-31,2110,Central Arkansas,30,64,526,Florida Gulf Coast,46,67,0,0
+401917960,2026-12-31,2511,Queens University,46,86,2046,Austin Peay,30,70,0,0
+401917975,2026-12-31,2000,Abilene Christian,30,69,2454,North Florida,46,76,0,0
+401920582,2026-12-31,156,Creighton,4,91,269,Marquette,4,81,0,1
+401920583,2026-12-31,2086,Butler,4,60,41,UConn,4,72,0,1
+401920885,2026-12-31,250,UT Arlington,30,65,294,Jacksonville,46,76,0,0
+401921113,2026-12-31,91,Bellarmine,46,63,2453,North Alabama,30,73,0,0
+401922259,2026-12-31,2697,West Florida,46,69,2198,Eastern Kentucky,30,70,0,0
+401924709,2026-12-31,171,Columbia,12,112,108862,Sarah Lawrence,,52,0,0
+401924727,2026-12-31,2250,Gonzaga,21,112,172,Cornell,12,66,0,0
+401926829,2026-12-31,2261,Hampton,10,88,131784,Regent,,73,0,0
+401927752,2026-12-31,2226,Florida Atlantic,62,82,2429,Charlotte,62,77,0,1
+401927753,2026-12-31,2724,Wichita State,62,80,249,North Texas,62,78,0,1
+401929147,2026-12-31,21,San Diego State,21,99,109670,Life Pacific,,67,0,0
+401929393,2026-12-31,2449,North Dakota State,49,83,507,Concordia (NE),,65,0,0
+401929398,2026-12-31,2437,Omaha,49,93,123350,Park University Gilbert,,73,0,0
+401932056,2026-12-31,47,Howard,16,100,2075,Bowie State,,69,0,0
